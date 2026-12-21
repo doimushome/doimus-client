@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General support
+    url: https://doimus.com/support
+    about: Questions, feedback, or anything that isn't a specific app bug.
+  - name: Hub (doimus-core) issues
+    url: https://github.com/doimushome/doimus-core/issues
+    about: Problems with the hub software itself, or feature requests for it.
+  - name: Plugins
+    url: https://github.com/doimushome/doimus-plugins
+    about: Problems with a plugin — open an issue on the plugin's own repository.

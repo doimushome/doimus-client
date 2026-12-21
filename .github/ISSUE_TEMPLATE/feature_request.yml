@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest an improvement for the Doimus mobile or desktop app.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping shape the app. Please don't include tokens, pairing codes, passwords, or private device data.
+
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      description: Which app would this apply to?
+      options:
+        - Mobile (iOS)
+        - Mobile (Android)
+        - Desktop
+        - All of them
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or frustration behind the request.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you imagine it working?
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Screenshots, alternatives you have considered, or how you currently work around it.
+    validations:
+      required: false

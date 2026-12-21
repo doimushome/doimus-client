@@ -1,0 +1,79 @@
+name: Bug report
+description: Something in the Doimus mobile or desktop app isn't working as expected.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. On the hub, app version is shown in Settings → About.
+        Please never include tokens, pairing codes, passwords, or private device data.
+
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      description: Which app is this about?
+      options:
+        - Mobile (iOS)
+        - Mobile (Android)
+        - Desktop
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      placeholder: e.g. 1.0.20
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and OS version
+      placeholder: e.g. iPhone 15, iOS 26.0
+    validations:
+      required: true
+
+  - type: input
+    id: hub-version
+    attributes:
+      label: Hub version
+      description: When the hub is involved — shown in the app's About screen or the hub settings.
+      placeholder: e.g. 1.0.1
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs (optional)
+      description: Drag files here if they help. Remove any sensitive data first.
+    validations:
+      required: false
